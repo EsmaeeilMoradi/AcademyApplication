@@ -21,4 +21,9 @@ dependencyResolutionManagement {
 
 rootProject.name = "Academy Application"
 include(":app")
- 
+include(":build-logic")
+include(":feature:feature-home")
+include("core:core-network")
+include(":core:core-domain")
+include(":core:core-data")
+include(":core:core-ui")
